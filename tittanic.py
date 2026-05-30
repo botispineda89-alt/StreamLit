@@ -22,7 +22,7 @@ def load_data() -> pd.DataFrame:
 df = load_data()
 col_title, col_btn = st.columns([5, 1])
 with col_title:
-    st.title("¿Que sabemos del Titanic?")
+    st.title("¿Que sabemos del Titanic? Por STEVE ALEXAANDER PINEDA RINCON 160004726")
 with col_btn:
     st.write("")
 st.dataframe(df.head(10))
